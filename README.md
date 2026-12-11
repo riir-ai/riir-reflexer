@@ -220,3 +220,16 @@ curl -s -X POST https://reflexer.foxfox.workers.dev/v1/decide -d @request.json
 [`decision_wire`]: ../katgpt-rs/crates/katgpt-core/src/decision_wire.rs
 [`katgpt-tetris`]: ../katgpt-rs/crates/katgpt-tetris
 [`katgpt-core`]: ../katgpt-rs/crates/katgpt-core
+
+## Citation
+
+If you use riir-reflexer in your work, cite it:
+
+```bibtex
+@misc{riir-reflexer-2026,
+    author={RIIR AI},
+    title={{riir-reflexer}},
+    year={2026},
+    howpublished={\url{https://github.com/riir-ai/riir-reflexer}},
+}
+```
