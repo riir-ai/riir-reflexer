@@ -1,5 +1,4 @@
 # Plan 002 — the vessel format crate (P3)
-
 **Status:** DONE — 2026-09-25, landed `587ed9d` (code, 47/47 gates green
 on aarch64 + x86_64) + the T7 docs close. Scope source: `.proposals/001`
 §"What ships here" (the vessel format crate) + riir-train Research 457
@@ -44,8 +43,7 @@ Branch: `develop`. Session markers on every commit.
 - [x] T4 Key-id rotation (read side): multi-key pin table, key-id in the
       header, revocation path — a signature under a revoked or unknown
       key-id FAILS CLOSED (the vessel never opens). (Plus the
-      `--vessel-pubkey` operator wildcard pin — the SEAL
-      `SEAL_VESSEL_PUBKEY` precedent — because the compiled-in
+      `--vessel-pubkey` operator wildcard pin because the compiled-in
       `DEFAULT_PINS` is deliberately EMPTY until the first artifact
       ships.)
 - [x] T5 Apply semantics: ATOMIC VERSIONED SWAP at the engine boundary —

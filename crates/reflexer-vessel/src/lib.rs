@@ -324,9 +324,8 @@ impl std::error::Error for VesselError {}
 pub struct PinTable {
     keys: Vec<(u32, VerifyingKey)>,
     revoked: Vec<u32>,
-    /// An operator-specified trust anchor (the `--vessel-pubkey` posture —
-    /// the SEAL `SEAL_VESSEL_PUBKEY` precedent): this key is trusted for
-    /// ANY key-id. It is an explicit operator act, never a default.
+    /// The operator can pass `--vessel-pubkey` to trust a key for ANY key-id.
+    /// This requires explicit configuration and is never the default.
     wildcard: Option<VerifyingKey>,
 }
 

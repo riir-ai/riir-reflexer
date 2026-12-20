@@ -1,5 +1,4 @@
 # Plan 004 — the Reflex ↔ Reflexer relation section on reflex.gist.rs/resources
-
 **Status:** COMPLETE — 2026-10-04. T0 resolved by TAKING OVER Plan 620's idle
 WIP (P1 landed: reflex-site `fe69bd2`, riir-rethink `7b86e8b`, riir-ai `0d5f852a1`);
 F16 landed BEFORE Group R starts (the amended collision order, recorded in 620).
@@ -135,7 +134,7 @@ reflex-site decision"* — this plan is that decision.
   count re-derived (10), stale header comments fixed ("four sections"/
   "three framing sentences" → six/four).
 - [x] T5 — gates all green: resources smoke PASS (six sections, four framings,
-  10 images, 32 glossary terms, numbers + moat + seal laws clean) ·
+  10 images, 32 glossary terms, numbers + moat + terminology checks clean) ·
   public_copy_gate PASS (7 pages × 2 sizes, 22 served md/svg) · render_flows
   --check all-in-sync · sync_mirror --check 16/16 · web_family_gate static
   PASS (S4: 19 flow SVGs, 4 migrated, 15 pinned) and --live PASS (4/4 fronts,
@@ -164,9 +163,8 @@ reflex-site decision"* — this plan is that decision.
 
 - No typed measured numbers anywhere in the section or the mirrored doc —
   classes only, link `/bench/` (numbers law; FAQ copy stays digit-free).
-- No internal record ids (`Plan/Proposal/Issue/Bench N`), no "seal" (say
-  lock/locked — the README's `SEAL_VESSEL_PUBKEY` precedent phrasing must
-  NOT cross into served copy), no training recipes (moat law — nothing here
+- No internal record ids (`Plan/Proposal/Issue/Bench N`), use lock/locked
+  for public copy (omit private deployment variable names), no training recipes (moat law — nothing here
   teaches how hosted heads are built; PUBLIC-RELEASE vs HOSTED-ONLY is
   explained as a class fact only).
 - Jargon glossed at first sight (rulebook, frozen genome, vessel, wire);

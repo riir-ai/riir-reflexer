@@ -109,7 +109,7 @@ accepted-out-of-scope under release lag.
 1. `DEFAULT_PINS` is EMPTY — with no public artifact minted yet, every
    real-world vessel fails `UnknownKey` until the owner pins the first
    minting key (deliberate; the `--vessel-pubkey` operator pin is the
-   interim path, the SEAL precedent).
+   interim path).
 2. The lineage chain is one parent deep per artifact (the header carries
    the parent commitment; ancestor-history traversal is a reader-side
    walk over files, not shipped state).

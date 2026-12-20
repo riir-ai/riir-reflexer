@@ -49,14 +49,14 @@ repo; file there.
 
 **Zero riir-\* dependencies — the leaf law.** `Visibility: public` above is
 machine-read by the workspace boundary guard: any path dep on a workspace
-sibling other than `katgpt-rs` fails the contract check mechanically — the
+sibling other than `../katgpt-rs` fails the contract check mechanically — the
 table above cannot be widened into compliance by an edit. No tokenomics code,
 no signing keys, no improvement loop — ever, in this repo.
 
 ## Public-origin sims
 
 - tetris (via the katgpt-rs Issue-893 module). Nothing from riir-games*,
-  mmorpg, or seal domains may enter.
+  mmorpg, or downstream game domains may enter.
 
 ## Drift ledger
 
